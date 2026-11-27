@@ -77,7 +77,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .nav a { padding: 8px 14px; border-radius: 999px; font-weight: 600; font-size: 15px; color: var(--muted); }
 .nav a:hover { background: var(--line2); color: var(--ink); }
 .nav a[aria-current="page"] { background: var(--ink); color: var(--bg); }
-.tabbar { position: fixed; z-index: 40; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(4, 1fr); background: var(--surface); border-top: 1px solid var(--line); padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 24px rgba(60,40,10,.08); }
+.tabbar { position: fixed; z-index: 40; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, 1fr); background: var(--surface); border-top: 1px solid var(--line); padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 24px rgba(60,40,10,.08); }
 .tabbar a { display: grid; justify-items: center; gap: 1px; padding: 6px 4px; border-radius: 14px; font-size: 12px; font-weight: 700; color: var(--muted); }
 .tabbar a .ic { font-size: 22px; line-height: 1.2; }
 .tabbar a[aria-current="page"] { color: var(--ink); background: var(--line2); }
@@ -302,6 +302,16 @@ a.cell.today { outline: 3px solid var(--ink); outline-offset: 2px; }
 @media (prefers-reduced-motion: no-preference) { .view { animation: rise .35s ease both; } @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 
+/* 계획 · 예산 화면 */
+.nxs { display: grid; gap: 8px; } @media (min-width: 760px) { .nxs { grid-template-columns: 1fr 1fr; } }
+.nx { display: grid; grid-template-columns: 36px 1fr auto; gap: 10px; align-items: center; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); }
+.nx .e { font-size: 22px; text-align: center; } .nx b { font-size: 15px; } .nx .ss { font-size: 13px; color: var(--muted); }
+.bud { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+.bud .r { display: grid; grid-template-columns: 1.7fr repeat(3, 1fr); gap: 6px; padding: 11px 14px; border-top: 1px solid var(--line2); font-size: 14px; align-items: center; }
+.bud .r:first-child { border-top: 0; } .bud .h { color: var(--muted); font-size: 12.5px; font-weight: 700; background: var(--surface2); }
+.bud .r span:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; } .bud .t { font-weight: 800; background: var(--surface2); }
+.bud-note { font-size: 13.5px; color: var(--muted); margin-top: 10px; }
+
 </style>
 </head>
 <body>
@@ -312,6 +322,7 @@ a.cell.today { outline: 3px solid var(--ink); outline-offset: 2px; }
       <a href="#/" data-nav="home">홈</a>
       <a href="#/todo" data-nav="todo">해야 할 일</a>
       <a href="#/book" data-nav="book">예약 현황</a>
+      <a href="#/plan" data-nav="plan">계획 · 예산</a>
       <a href="#/pack" data-nav="pack">짐 · 팁</a>
     </nav>
   </div>
@@ -321,6 +332,7 @@ a.cell.today { outline: 3px solid var(--ink); outline-offset: 2px; }
   <a href="#/" data-nav="home"><span class="ic">🏠</span>홈</a>
   <a href="#/todo" data-nav="todo"><span class="ic">✅</span>할 일</a>
   <a href="#/book" data-nav="book"><span class="ic">🎟️</span>예약</a>
+  <a href="#/plan" data-nav="plan"><span class="ic">🗺️</span>계획</a>
   <a href="#/pack" data-nav="pack"><span class="ic">🧳</span>짐·팁</a>
 </nav>
 <script>
@@ -333,7 +345,7 @@ TRIP.meta = {
   subtitle: "파리 · 바르셀로나 · 로마",
   start: "2027-02-03",
   end: "2027-02-17",
-  asOf: "2026-11-14",
+  asOf: "2026-11-28",
   nights: 13,
   travelers: [
     { name: "아빠", emoji: "🧑" },
@@ -562,6 +574,8 @@ TRIP.todos = [
     detail: "2/11 밤에 캄파니아 날씨 경보와 3일 예보, 열차표 도착 여부를 보고 가요/취소를 정해요.", day: "2027-02-13", st: "todo" },
   { id: "d20", due: "2027-02-03", who: "아빠", e: "🗼", title: "에펠탑 정상 재개장 공지 확인 (2/6)",
     detail: "정상은 2/5까지 공사로 닫히고 2/6이 재개장 첫날이에요. 2/3~2/5에 공식 공지와 날씨(강풍), 지하철·RER 운행을 확인해요. 이상이 있으면 에펠탑 고객센터에 문의하고, 정상이 닫히면 2층만 가요.", day: "2027-02-06", st: "todo" },
+  { id: "d21", due: "2027-02-08", who: "아빠", e: "🧳", title: "로마 짐 보관소 알아보기 (2/16)",
+    detail: "체크아웃(10시) 뒤 큰 가방 3개와 기내 가방 3개를 저녁 18:30까지 맡길 곳이 필요해요. 숙소는 짐을 맡아 주지 않고, 근처 보관소는 07:00~23:00에 연다고 해요. 2/8에 로마 숙소로 픽업 확정 메시지를 보낼 때 위치와 1개당 가격을 함께 물어요.", day: "2027-02-16", st: "todo" },
   { id: "x1", due: null, who: "아빠", e: "✅", title: "항공권 3구간 · TGV · 숙소 3곳 예약", detail: "모두 확정서를 받았어요.", day: null, done: true },
   { id: "x2", due: null, who: "아빠", e: "✅", title: "가이드 투어 5건 확정 (루브르·베르사유·고딕·콜로세움·바티칸) + 가우디 투어 예약", detail: "가우디 투어는 입장권 입금이 남았어요.", day: null, done: true },
   { id: "x3", due: null, who: "아빠", e: "✅", title: "루브르 · 베르사유 · 바티칸 입장권 선결제", detail: "루브르는 가이드를 통해 구매했고, 베르사유 €60과 바티칸 입장 비용은 입금했어요.", day: null, done: true }
@@ -994,6 +1008,43 @@ TRIP.legs = [
   { e: "✈️", t: "2/16 · 22:00" }
 ];
 
+/* 계획 · 예산 (2026-11-28 Freeze 반영). 금액은 원 단위, 1유로 = 1,472원으로 계산, 일부는 추정 */
+TRIP.plan = {
+  decisions: [
+    { e: "🌋", t: "폼페이를 갈까요? (2/13)", d: "하루를 통째로 써요(영어 소그룹 약 8시간, 약 75만 원). 후기가 적어서 12/15 전에 예약만 해 두고(나중에 결제) 2/12 아침까지는 무료로 취소할 수 있어요. 안 가면 2/13은 쉬는 날이 돼요." },
+    { e: "😴", t: "로마에서 가이드 4일 연속", d: "2/12 콜로세움, 2/13 폼페이, 2/14 미식 산책, 2/15 바티칸이 이어져요. 몸 상태를 보고 하나쯤 쉬어도 좋아요." },
+    { e: "⛪", t: "성 베드로 돔을 오를까요? (2/15)", d: "바티칸 투어가 끝난 뒤의 선택 일정이에요. 그날 컨디션을 보고 정해요." },
+    { e: "🧳", t: "2/16 짐 보관소", d: "체크아웃 뒤 큰 가방 3개와 기내 가방 3개를 저녁까지 맡길 곳이 필요해요. 2/8에 로마 숙소로 메시지를 보낼 때 함께 물어봐요." },
+    { e: "🔥", t: "파리 숙소 난방", d: "숙소가 아직 답하지 않았어요. 1/30 영상 체크인 때 물어봐요." }
+  ],
+  risks: [
+    { e: "🗼", t: "2/6 에펠탑 정상이 열지 않으면", d: "2/3~2/5에 공식 공지를 확인해요. 안 열면 2층까지만 가요. 그래도 12:30 베르사유 집합은 그대로예요." },
+    { e: "⏱️", t: "2/6 아침이 늦어지면", d: "10:45에 내려오기 시작하고 11:15이 마지노선이에요. 넘기면 지하철 대신 택시나 우버로 가요." },
+    { e: "🚄", t: "2/7 TGV가 취소되면", d: "무료로 바꿔서 14:42 열차를 타요. 2/8 몬세라트는 오후로 미루거나 쉬어요." },
+    { e: "💀", t: "카타콤 표를 못 사면", d: "팡테옹을 먼저 가고, 오전은 앵발리드(나폴레옹 묘)로 바꿔요. 2/1까지 정해요." },
+    { e: "⛰️", t: "몬세라트 케이블카가 안 다니면", d: "R5 열차로 한 정거장 더 가서 톱니열차로 올라가요. 그것도 안 되면 고딕지구 산책으로 바꿔요." },
+    { e: "🚆", t: "2/13에 로마 철도 파업이 있으면", d: "폼페이를 2/12 아침까지 무료로 취소하고 오스티아나 로마 지하 유적으로 바꿔요." },
+    { e: "👥", t: "가우디·고딕 투어 인원이 모자라면", d: "2/3까지 판매자 안내를 확인해요. 취소·변경 안내가 오면 그때 다시 정해요." },
+    { e: "📩", t: "예약을 들먹이는 수상한 메시지가 오면", d: "결제 링크, 카드 번호, 새 계좌 송금을 요구하는 메시지는 누르지 말고 숙소의 공식 연락처로 확인해요." },
+    { e: "💱", t: "환율이 오르면", d: "아직 안 낸 유로가 약 4,270유로라서 5% 오르면 약 31만 원이 늘어요." }
+  ],
+  budget: {
+    note: "1유로 = 1,472원으로 계산했고 식비·교통·보험·통신·예비비는 추정이에요. 로마·바르셀로나 숙소는 현지에서 내요. 만 원 단위로 반올림해서 합이 1만 원쯤 어긋날 수 있어요.",
+    rows: [
+      { e: "✈️", t: "비행기", paid: 5102600, left: 0 },
+      { e: "🚄", t: "기차", paid: 645400, left: 0 },
+      { e: "🏨", t: "숙소", paid: 1658600, left: 2083300 },
+      { e: "🎟️", t: "투어·입장권", paid: 1842300, left: 2142200 },
+      { e: "🚕", t: "교통", paid: 0, left: 685900 },
+      { e: "🍽️", t: "식비", paid: 0, left: 2383200 },
+      { e: "🛡️", t: "보험·통신", paid: 0, left: 112000 },
+      { e: "🧯", t: "예비비", paid: 0, left: 450500 }
+    ],
+    low: 16045900,
+    high: 18408100
+  }
+};
+
 TRIP.packing = [
   { id: "docs", e: "🛂", t: "서류 · 돈", items: [
     "여권 3개 (귀국일 기준 유효기간 3개월 이상)",
@@ -1311,6 +1362,26 @@ TRIP.tips = [
     return '<div class="wrap"><div class="sec-h" style="margin-top:26px"><h2>🧳 짐 싸기</h2><button class="btn ghost sm" id="reset">체크 모두 지우기</button></div><p class="hint" style="margin:-6px 0 14px;color:var(--muted);font-size:14px">체크 표시는 이 폰(브라우저)에만 저장돼요. 가족끼리는 따로 체크해요.</p><div class="packs">' + packs + '</div><div class="sec-h" style="margin-top:34px"><h2>💡 알아두면 좋은 것</h2></div><div class="tips">' + tips + "</div></div>";
   }
 
+  /* ---------- 계획 · 예산 ---------- */
+  function won(v) { return v ? Math.round(v / 10000).toLocaleString("ko-KR") + "만" : "—"; }
+  function viewPlan() {
+    var P = T.plan, B = P.budget, paid = 0, left = 0;
+    B.rows.forEach(function (r) { paid += r.paid; left += r.left; });
+    var next = openTodos().filter(function (t) { return t.due; }).slice(0, 5).map(function (t) {
+      var di = dueInfo(t.due);
+      return '<a class="nx" href="#/todo"><span class="e">' + t.e + '</span><div><b>' + esc(t.title) + '</b><div class="ss">' + ms(t.due) + "(" + dow(t.due) + ") · " + esc(t.who) + "</div></div>" + (di ? '<span class="pill ' + di.cls + '">' + di.txt + "</span>" : "") + "</a>";
+    }).join("");
+    function cards(list) { return list.map(function (x) { return '<div class="card tip"><span class="e">' + x.e + "</span><div><b>" + esc(x.t) + "</b><p>" + esc(x.d) + "</p></div></div>"; }).join(""); }
+    var rows = B.rows.map(function (r) { return '<div class="r"><span>' + r.e + " " + esc(r.t) + "</span><span>" + won(r.paid) + "</span><span>" + won(r.left) + "</span><span>" + won(r.paid + r.left) + "</span></div>"; }).join("");
+    var bud = '<div class="bud"><div class="r h"><span></span><span>낸 돈</span><span>낼 돈</span><span>합계</span></div>' + rows + '<div class="r t"><span>모두 합쳐서</span><span>' + won(paid) + "</span><span>" + won(left) + "</span><span>" + won(paid + left) + "</span></div></div>";
+    document.title = "계획 · 예산 · " + T.meta.title;
+    return '<div class="wrap"><div class="sec-h" style="margin-top:26px"><h2>⏰ 곧 다가오는 일</h2><span class="hint">자세한 건 ‘해야 할 일’에서</span></div><div class="nxs">' + next + "</div>"
+      + '<div class="sec-h" style="margin-top:34px"><h2>🤔 함께 정할 것</h2></div><div class="tips">' + cards(P.decisions) + "</div>"
+      + '<div class="sec-h" style="margin-top:34px"><h2>⚠️ 이런 일이 생기면</h2></div><div class="tips">' + cards(P.risks) + "</div>"
+      + '<div class="sec-h" style="margin-top:34px"><h2>💶 예산 한눈에</h2><span class="hint">단위: 만 원</span></div>' + bud
+      + '<p class="bud-note">' + esc(B.note) + " 전체는 약 " + won(B.low) + " ~ " + won(B.high) + "원 사이로 봐요.</p></div>";
+  }
+
   function notFound() {
     return '<div class="wrap"><a class="back" href="#/">← 전체 일정</a><div class="empty">찾는 페이지가 없어요. 홈으로 돌아가 주세요.</div></div>';
   }
@@ -1323,6 +1394,7 @@ TRIP.tips = [
     else if (p[0] === "city") html = viewCity(p[1]);
     else if (p[0] === "todo") { html = viewTodo(); nav = "todo"; }
     else if (p[0] === "book") { html = viewBook(); nav = "book"; }
+    else if (p[0] === "plan") { html = viewPlan(); nav = "plan"; }
     else if (p[0] === "pack") { html = viewPack(); nav = "pack"; }
     else html = viewHome();
     app.innerHTML = '<div class="view">' + html + '<div class="wrap"><div class="foot"><b>' + esc(T.meta.title) + "</b> · 마지막 업데이트 " + esc(T.meta.asOf) + "<br>가족이 보기 쉽게 정리한 요약이에요. 예약번호·계좌번호 같은 개인 정보는 일부러 넣지 않았고, 정보는 바뀔 수 있어요.</div></div></div>";
