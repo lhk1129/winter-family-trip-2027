@@ -489,13 +489,13 @@ TRIP.bookings = [
   { id: "g2", cat: "tour", e: "👑", title: "베르사유 궁전 반일 투어", sub: "한국어 공인가이드 · 입장권 입금 완료", when: "2/6(토) 12:30 ~ 18:00", st: "ok",
     note: "집합 개선문역 5번 출구 앞 LE VIN COEUR 카페 · 유선 이어폰·여권 · 개인 입장권(공식 패스)은 사지 마세요", day: "2027-02-06" },
   { id: "g3", cat: "tour", e: "🌙", title: "고딕지구 야경 투어", sub: "약 2시간 · 최소 3명 출발", when: "2/8(월) 19:50", st: "ok",
-    note: "집합 Plaça d’Isidre Nonell 1 · 22:00경 Liceu 극장 앞에서 끝", day: "2027-02-08" },
+    note: "집합 Plaça d’Isidre Nonell 1 · 22:00경 Liceu 극장 앞에서 끝 · 무료취소 2/7 17:00(한국, 바르셀로나 09:00)까지", day: "2027-02-08" },
   { id: "g4", cat: "tour", e: "🏛️", title: "가우디 하루 투어", sub: "카사 밀라·바트요·구엘공원·성가족 성당", when: "2/9(화) 07:50 집합 · 17:10쯤 해산", st: "pay",
-    note: "입장권·가이드비 €321(€107×3)을 입금해야 해요 — 판매자가 원화 금액을 안내하면(12/9 이후) 1/30까지", day: "2027-02-09" },
+    note: "입장권·가이드비 €321(€107×3)을 입금해야 해요 — 판매자가 원화 금액을 안내하면(12/9 이후) 1/30까지 · 투어비 전액 환불은 1/10까지(상품 안내 기준)", day: "2027-02-09" },
   { id: "g5", cat: "tour", e: "🏟️", title: "콜로세움·포로 로마노 투어", sub: "오전 · 입장료는 현장 현금", when: "2/12(금) 08:30~09:00 집합", st: "ok",
     note: "성인 €35×2 + 수안 학생 €10 현금, 수신기 €3×3 · 전날 저녁 카톡 단톡방", day: "2027-02-12" },
   { id: "g6", cat: "tour", e: "⛪", title: "바티칸 오전 투어", sub: "박물관·성 베드로 대성당·지하묘지", when: "2/15(월) 09:05 집합", st: "ok",
-    note: "입장 비용 입금 완료 · 현장 현금: 성 베드로 대성당 예약비 €7(인당인지 확인 필요) · 전날 카톡 단톡방", day: "2027-02-15" },
+    note: "입장 비용 입금 완료 · 현장 현금: 성 베드로 대성당 예약비 €7(인당인지 확인 필요) · 전날 카톡 단톡방 · 투어비 전액 환불 1/17(일) 08:00(한국)까지, 입장 비용은 환불 안 돼요", day: "2027-02-15" },
 
   { id: "w1", cat: "ticket", e: "🗼", title: "에펠탑 정상", sub: "09:30 첫 시간대 · 성인 2 + 청소년 1", when: "2/6(토) 09:30", st: "ok",
     note: "구매 완료(11/10) — 3명 €94.30, 환불·변경 불가. 정상이 2/5까지 공사로 닫혀서 2/6 아침으로 옮겼어요. 입장할 때 수안은 나이 증빙(여권)이 필요해요", day: "2027-02-06" },
@@ -556,11 +556,15 @@ TRIP.todos = [
   { id: "d9", due: "2027-01-25", who: "아빠", e: "📱", title: "eSIM · 카카오톡 설정 · 현금 준비",
     detail: "데이터 eSIM 준비. 카카오톡 ‘전체설정 → 친구 → 전화번호로 친구 추가 허용’ 켜기(바티칸·콜로세움 가이드가 단톡방에 초대해요). 현장 현금 유로 약 €120 이상: 콜로세움 €80 + 수신기 €9, 바티칸 성 베드로 예약비 €21(인당 €7이면) + 수신기 €9 [확인 필요].", day: null, st: "todo" },
   { id: "d10", due: "2027-01-25", who: "아빠", e: "🔔", title: "취소 마감 전 마지막 점검",
-    detail: "파리 숙소 1/26, 루브르 투어 1/29, 베르사유 투어와 TGV 1/31, 바르셀로나·로마 숙소 2/5, 콜로세움 투어 2/6. 계획이 바뀐다면 이 날짜 전에 결정해요.", day: null, st: "todo" },
+    detail: "파리 숙소 1/26 23:59(현지), 루브르 투어 1/29 08:00, 베르사유 투어 1/31 08:00, TGV 1/31, 바르셀로나·로마 숙소 2/5 23:59(현지), 콜로세움 투어 2/6 08:00, 고딕 야경 2/7 17:00. ‘현지’라고 적지 않은 시각은 한국 시각이에요. 계획이 바뀐다면 이 전에 결정해요. 가우디(1/10)·바티칸(1/17)은 더 빨라서 따로 있어요.", day: null, st: "todo" },
+  { id: "d25", due: "2027-01-08", who: "아빠", e: "🔔", title: "가우디 투어 그대로 갈지 확인 (투어비 전액 환불 1/10까지)",
+    detail: "상품 안내로는 1/10(일, 바르셀로나 날짜)까지 취소하면 투어비를 전액 돌려받고, 그 뒤는 단계별로 공제돼요. 판매자 안내 문구는 조금 달라서, 취소할 생각이면 먼저 채팅으로 확인해요. 계획대로 가면 할 일은 없어요.", day: "2027-02-09", st: "todo" },
+  { id: "d26", due: "2027-01-15", who: "아빠", e: "🔔", title: "바티칸 투어 그대로 갈지 확인 (투어비 전액 환불 1/17 08:00까지)",
+    detail: "1/17(일) 08:00(한국 시각)까지 취소하면 투어비를 전액 돌려받아요. 먼저 낸 입장 비용은 돌려받지 못해요. 계획대로 가면 할 일은 없어요.", day: "2027-02-15", st: "todo" },
   { id: "d11", due: "2027-01-30", who: "아빠", e: "📹", title: "파리 숙소 영상 체크인 (한국 18:00 = 파리 10:00)",
     detail: "WhatsApp 영상통화를 숙소에서 걸어와요. 여권 실물을 카메라로 보여요. 카드 등록은 이미 끝났으니, 카드 등록 링크가 또 오면 의심하고 숙소 메시지함에서 먼저 확인해요. 통화에서 물어볼 것: 2월 난방이 나오는지, 보증금 카드 승인이 언제 풀리는지, 도시세를 수안 면제로 고친 금액이 맞는지.", day: "2027-02-03", st: "todo" },
   { id: "d12", due: "2027-02-03", who: "아빠", e: "👥", title: "가우디·고딕 투어 출발 확정 확인",
-    detail: "가우디 투어는 최소 5명, 고딕 야경은 최소 3명이 모여야 출발해요. 투어 5일 전(2/4)까지 미달이면 취소·변경 안내가 올 수 있어요. 마이리얼트립 채팅과 메일을 확인해요.", day: "2027-02-09", st: "todo" },
+    detail: "가우디 투어는 최소 5명, 고딕 야경은 최소 3명이 모여야 출발해요. 투어 5일 전(고딕 2/3, 가우디 2/4)까지 미달이면 취소·변경 안내가 올 수 있어요. 마이리얼트립 채팅과 메일을 확인해요.", day: "2027-02-09", st: "todo" },
   { id: "d13", due: "2027-02-04", who: "아빠", e: "🚕", title: "2/7 새벽 05:45 택시 예약 (숙소 → 리옹역)",
     detail: "새벽 택시가 가능한지 [확인 필요]. 안 되면 숙소에 물어보거나 앱으로 예약해요. 짐이 많아서(큰 캐리어 3개) 택시가 편해요.", day: "2027-02-07", st: "todo" },
   { id: "d14", due: "2027-02-07", who: "아빠", e: "✉️", title: "로마 숙소에 공항 픽업 확정 메시지",
@@ -574,7 +578,7 @@ TRIP.todos = [
     detail: "성인 2 + 18세 미만 무료 1, 온라인 시간대 선택. 한국어 오디오가이드는 €5(선택).", day: "2027-02-05", st: "wait" },
   { id: "d20", due: "2027-02-03", who: "아빠", e: "🗼", title: "에펠탑 정상 재개장 공지 확인 (2/6)",
     detail: "정상은 2/5까지 공사로 닫히고 2/6이 재개장 첫날이에요. 2/3~2/5에 공식 공지와 날씨(강풍), 지하철·RER 운행을 확인해요. 이상이 있으면 에펠탑 고객센터에 문의하고, 정상이 닫히면 2층만 가요.", day: "2027-02-06", st: "todo" },
-  { id: "d21", due: "2027-02-08", who: "아빠", e: "🧳", title: "로마 짐 보관소 예약하기 (2/16)",
+  { id: "d21", due: "2027-02-02", who: "아빠", e: "🧳", title: "로마 짐 보관소 예약하기 (2/16)",
     detail: "숙소 근처 시내 보관소로 정했어요. 가방 개수가 정해지면 예약해요. 숙소는 12:30까지만 맡아 줘요.", day: "2027-02-16", st: "todo" },
   { id: "d22", due: "2027-01-15", who: "아빠", e: "✈️", title: "바뀐 항공 시각 확인 (2/11 IB5336)",
     detail: "2/11 바르셀로나→로마가 10:05→11:50(IB5336)으로 바뀌었어요. 수락은 필요 없어요. Booking 항공 예약에서 IB5336이 확정으로 나오는지 한 번 봐요.", day: "2027-02-11", st: "todo" },
@@ -626,7 +630,7 @@ window.TRIP = window.TRIP || {};
         E("12:30–13:30", "🍽️", "점심", "루브르 근처에서 먹어요", "free"),
         E("13:30–15:30", "⛪", "센강 산책 → 시테섬 노트르담", "노트르담은 무료로 들어가요(온라인 예약은 선택). 생트샤펠은 선택이고 유료·시간 지정이에요", "opt", { map: "Notre-Dame de Paris" }),
         E("15:30", "🚇", "숙소로 돌아가요", "지하철 4호선 시테역 → 에티엔 마르셀역", "free"),
-        E("16:00–18:30", "😴", "숙소에서 쉬어요", "내일은 에펠탑까지 보는 긴 날이에요", "free"),
+        E("16:00–18:30", "😴", "숙소에서 쉬어요", "내일은 카타콤과 팡테옹을 걷는 날이에요", "free"),
         E("18:30–20:00", "🍽️", "마레 쪽에서 저녁", "숙소 근처에서 걸어서", "free")
       ],
       lunch: [
@@ -782,7 +786,7 @@ window.TRIP = window.TRIP || {};
         E("07:50", "📍", "집합: 카사 밀라 건너편 몽클레어(Moncler) 매장 앞", "Passeig de Gràcia 89", "booked", { map: "Moncler, Passeig de Gracia 89, Barcelona", tag: "5분 전에 도착해요" }),
         E("오전~낮", "🏛️", "가우디 4곳 입장", "카사 밀라 · 카사 바트요 · 구엘공원 · 성가족 성당. 방문 순서는 가이드가 알려줘요. 차량 이동은 2번(구엘공원까지, 성가족 성당까지) 무료예요", "pay", { map: "Park Güell, Barcelona", tag: "입장권·가이드비 €321을 1/30까지 입금해야 해요 — 판매자가 원화 금액을 알려주면(12/9 이후) 이체" }),
         E("12시경", "🍽️", "점심 (가이드가 빠른 식사를 안내)", "개별 예약은 안 돼요", "free"),
-        E("오후", "⛪", "성가족 성당(사그라다 파밀리아) 입장", "성당 앞에서 약 15분 기다릴 수 있어요. 17:10쯤 성당 안에서 해산해요", "booked", { map: "Sagrada Família, Barcelona", tag: "성당 입장 시간이 늦어져 평소보다 30~40분 늦게 끝나요(판매자 11/29 안내). 점심은 15분 길어져요" }),
+        E("오후", "⛪", "성가족 성당(사그라다 파밀리아) 입장", "성당 앞에서 약 15분 기다릴 수 있어요. 17:10쯤 성당 안에서 해산해요", "pay", { map: "Sagrada Família, Barcelona", tag: "성당 입장 시간이 늦어져 평소보다 30~40분 늦게 끝나요(판매자 11/29 안내). 점심은 15분 길어져요" }),
         E("저녁", "🍽️", "저녁", "그라시아 동네에서 먹어도 좋아요", "free")
       ],
       lunch: [],
@@ -1008,7 +1012,6 @@ TRIP.legs = [
 /* 계획 · 예산 (2026-11-28 Freeze 반영). 금액은 원 단위, 1유로 = 1,472원으로 계산, 일부는 추정 */
 TRIP.plan = {
   decisions: [
-    { e: "😴", t: "로마 가이드 일정", d: "2/12 콜로세움, 2/14 미식 산책, 2/15 바티칸이에요. 2/13은 도무스 아우레아와 산 클레멘테를 가요." },
     { e: "⛪", t: "성 베드로 돔을 오를까요? (2/15)", d: "바티칸 투어가 끝난 뒤의 선택 일정이에요. 그날 컨디션을 보고 정해요." },
     { e: "🧳", t: "2/16 짐 보관소", d: "숙소 근처 시내 보관소로 정했어요. 가방 개수가 정해지면 예약해요." },
     { e: "🔥", t: "파리 숙소 난방", d: "숙소가 아직 답하지 않았어요. 1/30 영상 체크인 때 물어봐요." }
@@ -1024,7 +1027,7 @@ TRIP.plan = {
     { e: "💱", t: "환율이 오르면", d: "아직 안 낸 유로가 약 4,270유로라서 5% 오르면 약 31만 원이 늘어요." }
   ],
   budget: {
-    note: "1유로 = 1,472원으로 계산했고 식비·교통·보험·통신·예비비는 추정이에요. 로마·바르셀로나 숙소는 현지에서 내요. 만 원 단위로 반올림해서 합이 1만 원쯤 어긋날 수 있어요. 식비는 2/13·2/14 저녁 예약을 반영하기 전 값이에요.",
+    note: "1유로 = 1,472원으로 계산했고 식비·교통·보험·통신·예비비는 추정이에요. 로마·바르셀로나 숙소는 현지에서 내요. 만 원 단위로 반올림해서 합이 1만 원쯤 어긋날 수 있어요. 식비는 2/13·2/14 저녁 예약을 반영하기 전 값이에요. 도무스 아우레아·산 클레멘테 표값도 아직 넣지 않았어요.",
     rows: [
       { e: "✈️", t: "비행기", paid: 5102600, left: 0 },
       { e: "🚄", t: "기차", paid: 645400, left: 0 },
@@ -1085,7 +1088,7 @@ TRIP.tips = [
   { e: "📞", t: "긴급할 때", d: "유럽 어디서나 긴급전화는 112예요. 여권 분실 등은 외교부 영사콜센터 +82-2-3210-0404(24시간)에 연락해요." },
   { e: "🎒", t: "소매치기 조심", d: "지하철 · 관광지 · 람블라스에서는 가방을 앞으로 메고, 휴대폰을 테이블 위에 두지 않아요." },
   { e: "🌡️", t: "날씨", d: "2월은 겨울이에요. 대략 파리 3~9℃, 바르셀로나 6~14℃, 로마 4~13℃예요. 비 올 수 있으니 우산과 방수 겉옷을 챙겨요." },
-  { e: "🌅", t: "해가 일찍 져요", d: "파리 일몰은 2/3 17:49, 2/5 17:52, 2/7 17:56이에요. 바르셀로나는 2/7 18:13이에요. 에펠탑은 일몰 직전에 올라가요." },
+  { e: "🌅", t: "해가 일찍 져요", d: "파리 일몰은 2/3 17:49, 2/5 17:52, 2/7 17:56이에요. 바르셀로나는 2/7 18:13이에요." },
   { e: "⛪", t: "성당 · 바티칸 복장", d: "어깨와 무릎을 가려요. 성가족 성당은 모자 · 슬리퍼 · 짧은 하의도 안 돼요(샌들은 가능)." },
   { e: "🍽️", t: "식사 시간", d: "스페인은 저녁이 늦어요(20시 30분쯤부터 문 여는 곳이 많아요). 이탈리아 식당은 자릿세(coperto)가 붙을 수 있어요." },
   { e: "🚇", t: "지하철 · 기차 표", d: "표는 목적지에서 나갈 때까지 버리지 말고 가지고 있어요. 중간에 검표가 있을 수 있어요." },
@@ -1240,7 +1243,7 @@ TRIP.tips = [
     var nTr = T.bookings.filter(function (b) { return b.cat === "train"; }).length;
     var tOk = T.bookings.filter(function (b) { return b.cat === "tour" && b.st === "ok"; }).length;
     var tPay = T.bookings.filter(function (b) { return b.cat === "tour" && b.st === "pay"; }).length;
-    var stats = [["🗓️", "13박 15일", "2/3 ~ 2/17"], ["🏙️", T.cities.length + "개 도시", "3개 나라"], ["✈️", "비행 " + nFl + " · 기차 " + nTr, "이동은 모두 예약 끝"], ["🧑‍🏫", "가이드 투어 " + nTours + "번", "확정 " + tOk + (tPay ? " · 입금 전 " + tPay : "")]]
+    var stats = [["🗓️", "13박 15일", "2/3 ~ 2/17"], ["🏙️", T.cities.length + "개 도시", "3개 나라"], ["✈️", "비행 " + nFl + " · 기차 " + nTr, "비행기·기차는 모두 예약 끝"], ["🧑‍🏫", "가이드 투어 " + nTours + "번", "확정 " + tOk + (tPay ? " · 입금 전 " + tPay : "")]]
       .map(function (x) { return '<div class="card stat"><span class="e">' + x[0] + "</span><b>" + x[1] + '</b><span class="s">' + x[2] + "</span></div>"; }).join("");
     return '<section class="hero"><div class="art a1">' + art("eiffel") + '</div><div class="art a2">' + art("sagrada") + '</div><div class="art a3">' + art("colosseum") + '</div><div class="wrap hero-in"><div><div class="eyebrow">✈️ FAMILY TRIP · 2027</div><h1>' + esc(m.title) + '</h1><div class="route-line">' + T.cities.map(function (c) { return c.flag + " " + esc(c.name); }).join(" → ") + '</div><div class="dates">' + md(m.start) + "(" + dow(m.start) + ") ~ " + md(m.end) + "(" + dow(m.end) + ") · " + m.nights + '박</div><div class="crew">' + crew + '</div></div><div class="dday"><div class="big">' + big + '</div><div class="small">' + small + "</div></div></div></section>" +
       '<div class="wrap"><section class="sec pull" aria-label="여행 경로">' + ribbon() + '</section><section class="sec"><div class="stats">' + stats + "</div></section>" +
@@ -1259,7 +1262,7 @@ TRIP.tips = [
     var c = city(day.cls), meter = "";
     for (var i = 1; i <= 4; i++) meter += '<i class="' + (i <= day.effort ? "on" : "") + '"></i>';
     var effLabel = ["쉬는 날", "여유로워요", "보통이에요", "조금 힘들어요", "꽉 찬 날이에요"][day.effort];
-    var nb = day.events.filter(function (e) { return e.st === "booked"; }).length;
+    var nb = T.bookings.filter(function (b) { return b.day === day.date && (b.st === "ok" || b.st === "pay"); }).length;
     var facts = '<span class="fact">🚶 <span class="meter">' + meter + "</span> " + effLabel + "</span>" + (day.sunset ? '<span class="fact">🌅 일몰 ' + day.sunset + "</span>" : "") + (nb ? '<span class="fact">✅ 예약 ' + nb + "건</span>" : "") + '<span class="fact">📍 ' + esc(day.route) + "</span>";
     var hero = heroFor(day.cls, day.cls2, '<span class="dayn">DAY ' + day.n + '</span><h1>' + day.icon + " " + esc(day.title) + '</h1><div class="dd">' + md(day.date) + " " + dow(day.date) + '요일</div><p class="sm">' + esc(day.summary) + '</p><div class="facts">' + facts + "</div>", c ? c.art : "");
     var tl = day.events.map(function (e) {
@@ -1329,8 +1332,15 @@ TRIP.tips = [
     T.bookings.forEach(function (b) { counts[b.st] = (counts[b.st] || 0) + 1; });
     Object.keys(T.status).forEach(function (k) { if (counts[k]) sum += '<span class="pill ' + T.status[k].cls + '">' + T.status[k].label + " " + counts[k] + "</span>"; });
     var html = '<div class="wrap"><div class="sec-h" style="margin-top:26px"><h2>🎟️ 예약 현황</h2><span class="hint">예약번호는 일부러 넣지 않았어요</span></div><div class="sumbar">' + sum + "</div>";
+    var groups = [];
     T.bookingCats.forEach(function (cat) {
-      var list = T.bookings.filter(function (b) { return b.cat === cat.id; });
+      var all = T.bookings.filter(function (b) { return b.cat === cat.id; });
+      if (cat.id !== "ticket") { groups.push([cat, all]); return; }
+      groups.push([cat, all.filter(function (b) { return b.st !== "ok"; })]);
+      groups.push([{ e: "✅", t: "끝낸 것" }, all.filter(function (b) { return b.st === "ok"; })]);
+    });
+    groups.forEach(function (g) {
+      var cat = g[0], list = g[1];
       if (!list.length) return;
       html += '<section class="group"><h2>' + cat.e + " " + cat.t + " <small>" + list.length + '개</small></h2><div class="bks">' + list.map(function (b) {
         var st = T.status[b.st];
