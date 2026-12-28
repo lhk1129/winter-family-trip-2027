@@ -588,8 +588,8 @@ TRIP.todos = [
     detail: "요금제는 SKT baro 24GB + 가족로밍으로 정했어요. T월드에 로그인이 되는지, 가족결합이 돼 있는지, 딸이 청소년 요금제인지만 봐요. 가족결합이 없으면 가족관계증명서를 준비하고, 청소년 요금제면 로밍 허용부터 신청해요.", day: null, st: "todo" },
   { id: "d66", due: "2027-01-10", who: "아빠", e: "🔔", title: "가우디 투어 마지막 결정 (투어비 전액 환불 1/11 08:00까지)",
     detail: "한국 1/11 08:00까지(추정) 취소하면 투어비를 모두 돌려받고, 그 뒤는 단계별로 공제돼요. 계획대로 가면 할 일은 없어요.", day: "2027-02-09", st: "todo" },
-  { id: "d34", due: "2027-01-12", who: "아빠", e: "🍝", title: "로마 첫날 식당 예약 (1/12 한국 08:00부터)",
-    detail: "Il Bocconcino 2/11 14:30, Hosteria Grappolo d'Oro 2/11 18:45. 온라인이 안 되면 한국 18:00에 전화해요. Grappolo d'Oro에 자리가 없으면 그날 바로 Baccano 2/11 18:30으로 잡아요.", day: "2027-02-11", st: "wait" },
+  { id: "d34", due: "2027-01-12", who: "아빠", e: "🍝", title: "로마 첫날 저녁 식당 예약 (1/12 한국 08:00부터)",
+    detail: "Hosteria Grappolo d'Oro 2/11 18:45. 온라인이 안 되면 한국 18:00에 전화해요. Grappolo d'Oro에 자리가 없으면 그날 바로 Baccano 2/11 18:30으로 잡아요.", day: "2027-02-11", st: "wait" },
   { id: "d23", due: "2027-01-14", who: "아빠", e: "🎟️", title: "도무스 아우레아 표 사기 (2/13 오전)",
     detail: "영어 투어(가상현실 포함), 3명 약 €60이고 환불이 안 돼요. 1/14 한국 08:00과 16:50~20:00에 봐요(열리는 때는 추정이에요). 없으면 1/15에 한 번 더 봐요. 그래도 없으면 1/18에 팔라초 발렌티니 2/13 11:00으로 정해요. 2/14 오전 표를 사면 산책을 2/13 10:00으로 옮겨요. https://colosseo.it/en/tickets/domus-aurea/", day: "2027-02-13", st: "wait" },
   { id: "d24", due: "2027-01-14", who: "아빠", e: "⛪", title: "산 클레멘테 표 사기 (2/13 14:30)",
@@ -1007,8 +1007,8 @@ window.TRIP = window.TRIP || {};
         E("11:50–12:45", "🧳", "로마 도착 · 짐 찾기", "40~60분 걸려요. 기다리면서 판테온 표를 사고, Da Nerone에 전화해 2/13 12:30 점심이 그대로인지 물어봐요. 그대로면 예비로 잡은 Enoteca Cavour 313은 취소해요", "free", { map: "Rome Fiumicino Airport" }),
         E("12:45–13:40", "🚐", "숙소 픽업 차량 (€60)", "40~55분 걸려요. 답이 없으면 정액 택시 €55를 타요", "check", { map: "Colosseo Living Suites, Via della Polveriera 17, Roma", tag: "2/7에 편명·인원·만날 곳을 다시 보내야 확정돼요. 카드가 되는지도 그때 물어봐요", left: 1 }),
         E("13:40–14:15", "🏨", "체크인", "정한 시각은 14:00이에요. 일찍 도착하면 가방만 둬요", "free", { tag: "도시세 €90(€6×3명×5박)는 숙소에 직접 내요. 언제, 카드인지 현금인지는 2/7에 물어봐요" }),
-        E("14:30–15:30", "🍝", "점심: Il Bocconcino", "숙소에서 걸어서 9~10분이에요. 저녁이 든든하니 파스타 한 접시로 가볍게 먹어요", "need", { map: "Il Bocconcino, Via Ostilia 23, Roma", rk: "food", by: "2027-01-12", how: "온라인 · 1/12 한국 08:00에 열려요" }),
-        E("15:40–16:05", "😴", "숙소에서 잠깐 쉬어요", "16:05에 택시로 판테온에 가요", "free"),
+        E("14:15–15:15", "🍕", "점심: La Prezzemolina 조각 피자", "숙소에서 걸어서 6분이에요. 저녁이 파스타라 점심은 조각 피자와 수플리(튀긴 주먹밥)를 사 와서 숙소에서 가볍게 먹어요", "free", { map: "La Prezzemolina, Via del Colosseo 1, Roma", tag: "예약 없음 · 17:00까지 · 무게로 계산하니 자르기 전에 크기를 짚고 값을 물어봐요" }),
+        E("15:15–16:05", "😴", "숙소에서 쉬어요", "16:05에 택시로 판테온에 가요", "free"),
         E("16:30–17:05", "🏛️", "판테온 안", "2천 년 가까이 된 둥근 천장을 안에서 봐요. 어른 둘이 €14이고 딸은 무료 표를 함께 받아요", "need", { map: "Pantheon, Roma", tag: "표는 로마에 도착한 뒤에 사요 · 매표는 18:00에 끝나요" }),
         E("17:08–17:20", "🧦", "가게 ① Gammarelli", "1798년부터 이어 온 교황의 재단사예요. 추기경이 신는 빨간 양말을 누구나 살 수 있어요", "free", { map: "Ditta Annibale Gammarelli, Via di Santa Chiara 34, Roma" }),
         E("17:23–17:36", "🍫", "가게 ② Moriondo e Gariglio", "1850년부터 이어 온 수제 초콜릿 가게예요. 발렌타인 초콜릿을 미리 사기 좋아요", "free", { map: "Moriondo e Gariglio, Via del Piè di Marmo 21, Roma" }),
@@ -1019,8 +1019,8 @@ window.TRIP = window.TRIP || {};
         E("20:30–22:00", "💶", "내일 준비 · 22:00에 자요", "콜로세움 단톡방을 보고, 현금 €90 봉투와 여권을 챙겨 둬요", "check")
       ],
       lunch: [
-        M("Il Bocconcino", "로마 가정식", "1인 €22~30", "14:30 · 예약 필요 · 오후에 쉬지 않아요", "Il Bocconcino, Via Ostilia 23, Roma"),
-        M("La Prezzemolina", "조각 피자 포장", "값 확인 필요", "비행기가 늦었을 때 · 숙소에서 걸어서 6분", "La Prezzemolina, Via del Colosseo 1, Roma")
+        M("La Prezzemolina", "조각 피자 포장", "1인 €8~13", "예약 없음 · 숙소에서 걸어서 6분 · 11:00~17:00", "La Prezzemolina, Via del Colosseo 1, Roma"),
+        M("Forno da Milvio", "조각 피자 포장", "1인 €7~13", "La Prezzemolina가 닫았거나 17:00이 넘었을 때 · 숙소에서 걸어서 6분 · 목요일은 21:00까지", "Forno da Milvio, Via dei Serpenti 7, Roma")
       ],
       dinner: [
         M("Hosteria Grappolo d'Oro", "로마 요리", "1인 €32~42", "18:45 · 예약 필요 · 로마 파스타가 €16이에요", "Hosteria Grappolo d'Oro, Piazza della Cancelleria 80, Roma"),
