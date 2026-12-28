@@ -571,8 +571,8 @@ TRIP.todos = [
     detail: "세 사람 모두 두 번 맞았는지 예방접종도우미나 병원에서 봐요. 병원에 가는 김에 딸의 무료 독감 접종도 해요. 한 번이 모자라면 늦어도 1/20까지, 기록이 없으면 12/28과 1/25에 맞아요.", day: null, st: "todo" },
   { id: "d28", due: "2026-12-31", who: "아빠", e: "🏚️", title: "2/14 ‘로마의 이상한 건물들’ 산책 예약 (딸에게 먼저 물어보기)",
     detail: "10:00~12:00, 3명이에요. 영어로 두 시간 걷고 한 번에 최대 5명이라 자리가 빨리 찰 수 있어요. 에어비앤비에서 예약하고, 마지막 화면에서 무료 취소 시각(로마 2/13 10:00)을 봐요. 영어로만 하는지, 지하 극장에 들어가는지, 어디서 끝나는지도 물어봐요.", day: "2027-02-14", st: "todo" },
-  { id: "d29", due: "2026-12-31", who: "아빠", e: "🍽️", title: "식당 예약 1차: 자리가 이미 열린 곳 (파리 3 · 로마 3)",
-    detail: "파리: L'Apibo 2/3 20:30, Breizh Café Odéon 2/5 11:30, 예비로 Ambassade d'Auvergne 2/6 19:00. 로마: Ardecore 2/12 19:00, Cuoco & Camicia 2/15 19:00, 예비로 Enoteca Cavour 313 2/13 12:30.", day: null, st: "todo" },
+  { id: "d29", due: "2026-12-31", who: "아빠", e: "🍽️", title: "식당 예약 1차: 먼저 잡을 곳 (파리 3 · 로마 3)",
+    detail: "파리: L'Apibo 2/3 20:30, Breizh Café Odéon 2/5 11:30, 예비로 Ambassade d'Auvergne 2/6 19:00. 로마: Sciuè Sciuè Cucina 2/12 19:00(자리가 없으면 Taverna Urbana), Cuoco & Camicia 2/15 19:00, 예비로 Enoteca Cavour 313 2/13 12:30.", day: null, st: "todo" },
   { id: "d30", due: "2026-12-31", who: "모두", e: "🏫", title: "휴가와 체험학습 신청 알아보기",
     detail: "설 연휴를 빼고 평일이 9일이에요(2/3 · 4 · 5 · 10 · 11 · 12 · 15 · 16 · 17). 학교에는 신청 기한과 남은 일수를 물어봐요.", day: null, st: "todo" },
 
@@ -1045,8 +1045,8 @@ window.TRIP = window.TRIP || {};
         E("15:45–16:15", "⛪", "모세상: 산 피에트로 인 빈콜리", "미켈란젤로가 조각한 모세를 봐요. 숙소에서 걸어서 5분이에요", "opt", { map: "Basilica di San Pietro in Vincoli, Roma", tag: "무료 · 예약 없음 · 오후는 15:00~17:50에 열어요" }),
         E("16:15–17:00", "🚶", "트라야누스 원주와 베네치아 광장", "모세상을 보고 언덕으로 가는 길이에요. 모두 약 35분 걸어요", "opt", { map: "Colonna Traiana, Roma" }),
         E("17:05–17:45", "🌇", "캄피돌리오 언덕의 노을", "포로 로마노가 한눈에 보여요. 무료이고, 숙소에서 걸어서 15~22분이에요", "free", { map: "Piazza del Campidoglio, Roma" }),
-        E("18:15–18:45", "🛍️", "몬티 가게 구경", "딸이 고르는 가게에 들어가 봐요", "free", { map: "Rione Monti, Roma" }),
-        E("19:00–20:10", "🍕", "저녁: Ardecore", "나폴리식 피자로 가볍게 먹어요. 몬티에서 약 15분, 숙소까지 14분 걸어요", "need", { map: "Ardecore, Via Buonarroti 32, Roma", rk: "food", by: "2026-12-31", how: "온라인" }),
+        E("18:15–18:50", "🛍️", "몬티 가게 구경", "딸이 고르는 가게에 들어가 봐요", "free", { map: "Rione Monti, Roma" }),
+        E("19:00–20:20", "🍽️", "저녁: Sciuè Sciuè Cucina", "문어·생선·고기 요리가 있는 나폴리풍 작은 식당이에요. 몬티 가게 거리에서 약 6분, 숙소까지 6분 걸어요", "need", { map: "Sciuè Sciuè Cucina, Via Urbana 56, Roma", rk: "food", by: "2026-12-31", how: "온라인·전화" }),
         E("20:30", "🌬️", "내일 비바람 특보 확인", "강한 비바람 특보가 나오면 도무스 아우레아가 닫혀요. 22:00에 자요", "check")
       ],
       lunch: [
@@ -1054,10 +1054,10 @@ window.TRIP = window.TRIP || {};
         M("Enoteca Cavour 313", "와인바 · 이탈리안", "1인 약 €33~38", "자리가 없을 때 13:30 · 숙소에서 걸어서 5분", "Enoteca Cavour 313, Roma")
       ],
       dinner: [
-        M("Ardecore", "나폴리식 피자", "1인 €20~28", "19:00 · 예약 필요", "Ardecore, Via Buonarroti 32, Roma"),
-        M("Pizzeria Alle Carrette", "로마식 피자", "1인 약 €15~22", "Ardecore 대신 갈 때 · Ardecore를 먼저 취소해요 · 예약 없이 18:55에 줄 서기 · 숙소에서 걸어서 6분", "Pizzeria Alle Carrette, Roma")
+        M("Sciuè Sciuè Cucina", "나폴리풍 요리", "1인 약 €33~40", "19:00 · 예약 필요 · 구운 문어, 양갈비, 소 안심이 있고 메뉴는 자주 바뀌어요", "Sciuè Sciuè Cucina, Via Urbana 56, Roma"),
+        M("Taverna Urbana", "로마 가정식", "1인 €20~30", "Sciuè Sciuè에 자리가 없을 때 19:00 · 예약 필요 · 숙소에서 걸어서 9분", "Taverna Urbana, Via Urbana 137, Roma")
       ],
-      mealNote: "하루 한 끼는 추천 식당에서 — 오늘은 점심 La Taverna dei Fori Imperiali예요. 저녁은 피자로 가볍게 먹어요.",
+      mealNote: "하루 한 끼는 추천 식당에서 — 오늘은 점심 La Taverna dei Fori Imperiali예요. 저녁은 숙소 가까이에서 문어나 고기 요리를 나눠 먹어요.",
       bring: ["여권 3개 (딸 학생 요금 확인용)", "유로 현금 €89", "편한 신발"],
       notes: ["입장료는 성인 €35 × 2 + 딸 학생 €10 = €80이에요. 수신기는 €3 × 3이에요.", "입장권은 환불이 안 돼요. 투어 무료취소는 파리 2/5 밤 12시(한국 2/6 08:00)까지예요. 2/5 저녁에 정해요.", "비가 와도 투어는 그대로 가요. 노을 전망만 빼고 쉬어요.", "모세상과 베네치아 광장은 선택이에요. 예약이 없으니 그날 정해요. 비가 오면 모세상만 보고 돌아와요."]
     },
