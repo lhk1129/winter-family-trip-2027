@@ -733,17 +733,18 @@ window.TRIP = window.TRIP || {};
         E("16:25–18:00", "🛂", "파리 샤를드골공항 도착", "2터미널 E에 내려요(e-티켓 기준). 입국 심사(EES 등록)와 짐 찾기 — 60~90분 걸려요. 기다리면서 내일 저녁 Le Tout-Paris를 그대로 갈지 정해요(취소는 18:45까지)", "free", { map: "Charles de Gaulle Airport" }),
         E("18:00–19:15", "🚕", "공항 → 숙소", "택시 정액 €56(숙소 안내)이에요. 가방이 6개라 큰 차를 타고, 퇴근 시간이라 약 70분 걸려요", "free"),
         E("19:15–19:45", "🏨", "숙소 체크인", "들어가는 방법은 아빠가 가진 안내를 따라요", "check", { map: "Apartments du Louvre Le Marais, Paris", tag: "1/30 영상 체크인을 먼저 해야 해요" }),
-        E("19:45–20:20", "📱", "연락 확인 · 짧은 샤워", "내일 루브르 시각을 봐요. 내일 생트샤펠 표도 이때 사요", "check"),
-        E("20:30–21:40", "🍽️", "저녁: Le Petit Bouillon Pharamond", "숙소에서 걸어서 2분인 프랑스 대중식당이에요. 예약 없이 자정까지 받아요. 많이 피곤하면 피자를 포장해 와서 숙소에서 먹어요", "free", { map: "Le Petit Bouillon Pharamond, 24 rue de la Grande Truanderie, Paris", tag: "예약 없음 · 줄이 길면 명단에 이름을 올리고 기다려요" }),
+        E("19:45–20:20", "📱", "저녁 식당 고르기 · 연락 확인 · 짧은 샤워", "체력을 보고 저녁 식당을 셋 중 하나로 정해요. 내일 루브르 시각을 보고, 내일 생트샤펠 표도 이때 사요", "check"),
+        E("20:30–21:40", "🍽️", "저녁: Pharamond · L'Apibo · La Grille 중 하나", "미리 예약하지 않고 그날 정해요. 셋 다 숙소에서 걸어서 2~3분이에요. 아주 피곤하면 피자를 포장해 와서 숙소에서 먹어요", "free", { map: "Le Petit Bouillon Pharamond, 24 rue de la Grande Truanderie, Paris", tag: "L'Apibo와 La Grille는 19:45쯤 전화로 자리를 물어봐요 · 자리가 없으면 Pharamond로 가요(지도는 Pharamond)" }),
         E("22:00", "😴", "자요", "시차 적응 첫날이에요. 내일은 07:15에 일어나요", "free")
       ],
       lunch: [],
       dinner: [
-        M("Le Petit Bouillon Pharamond", "부이용(대중식당)", "1인 약 €22 (추정)", "20:30쯤 · 예약 없음 · 자정까지 · 양파 수프 €4.80, 닭고기 €13.50", "Le Petit Bouillon Pharamond, 24 rue de la Grande Truanderie, Paris"),
-        M("Dalmata", "피자 포장", "한 판 €13~18", "많이 피곤할 때 · 숙소에서 걸어서 2분 · 21:30 전에 가요", "Dalmata, 8 rue Tiquetonne, Paris"),
-        M("La Grille Montorgueil", "비스트로", "1인 €40~50", "기운이 남을 때 · 숙소에서 걸어서 3분 · 저녁엔 붐벼서 자리가 없으면 Pharamond로 가요", "La Grille Montorgueil, 50 rue Montorgueil, Paris")
+        M("Le Petit Bouillon Pharamond", "부이용(대중식당)", "1인 약 €22 (추정)", "가볍게 먹고 싶을 때 · 걸어서 2분 · 예약 없음 · 자정까지 · 줄이 길면 명단에 이름을 올려요 · 양파 수프 €4.80, 닭고기 €13.50", "Le Petit Bouillon Pharamond, 24 rue de la Grande Truanderie, Paris"),
+        M("L'Apibo", "조용한 프랑스 비스트로", "1인 €40~52", "조용히 제대로 먹고 싶을 때 · 걸어서 3분 · 19:45쯤 전화로 20:30 자리를 물어봐요 · 두 코스부터 · 여덟 시간 익힌 돼지고기와 농어가 대표예요", "L'Apibo, 31 rue Tiquetonne, Paris"),
+        M("La Grille Montorgueil", "비스트로", "1인 €40~50", "활기찬 곳에서 스테이크를 먹고 싶을 때 · 걸어서 3분 · 19:45쯤 전화하거나 들러 봐요 · 저녁엔 붐벼요", "La Grille Montorgueil, 50 rue Montorgueil, Paris"),
+        M("Dalmata", "피자 포장", "한 판 €13~18", "아주 피곤할 때 · 걸어서 2분 · 21:30 전에 가요", "Dalmata, 8 rue Tiquetonne, Paris")
       ],
-      mealNote: "점심은 기내식이에요. 저녁은 예약하지 않고 그날 체력을 보고 정해요. 기본은 Pharamond, 많이 피곤하면 피자 포장이에요.",
+      mealNote: "점심은 기내식이에요. 저녁은 예약하지 않고 그날 체력을 보고 셋 중 하나로 정해요.",
       bring: ["여권 3개", "예약 확인서(폰)", "숙소 예약에 쓴 카드 실물", "택시비용 카드 · 유로 약간"],
       notes: ["저녁 예약이 없어서 비행기가 늦어도 취소할 것이 없어요. Pharamond는 자정까지 해요.", "숙소에 밤 11시 넘어 도착하면 내일 루브르 가이드에게 바로 알려요.", "보증금용 카드 등록은 이미 끝났어요(청구 아님).", "온수는 약 40분만 계속 나와요. 첫날 밤 샤워는 짧게 번갈아 해요."]
     },
